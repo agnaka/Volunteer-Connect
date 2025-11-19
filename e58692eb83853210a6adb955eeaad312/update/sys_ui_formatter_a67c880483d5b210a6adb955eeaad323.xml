@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_formatter">
+    <sys_ui_formatter action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <angular_module/>
+        <formatter>process_flow.xml</formatter>
+        <name>Volunteer</name>
+        <seismic_component/>
+        <sys_class_name>sys_ui_formatter</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-13 21:14:39</sys_created_on>
+        <sys_id>a67c880483d5b210a6adb955eeaad323</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Volunteer</sys_name>
+        <sys_package display_value="Volunteer Connect" source="x_1387853_volunt_0">e58692eb83853210a6adb955eeaad312</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Volunteer Connect">e58692eb83853210a6adb955eeaad312</sys_scope>
+        <sys_update_name>sys_ui_formatter_a67c880483d5b210a6adb955eeaad323</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-13 21:14:39</sys_updated_on>
+        <table>x_1387853_volunt_0_registro</table>
+        <type>formatter</type>
+    </sys_ui_formatter>
+</record_update>

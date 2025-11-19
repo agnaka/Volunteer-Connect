@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_policy_action">
+    <sys_ui_policy_action action="DELETE">
+        <cleared>false</cleared>
+        <disabled>true</disabled>
+        <field>temperatura_local</field>
+        <field_message/>
+        <field_message_type>none</field_message_type>
+        <mandatory>ignore</mandatory>
+        <sys_class_name>sys_ui_policy_action</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-14 15:19:22</sys_created_on>
+        <sys_id>ebd484dc83113210a6adb955eeaad3b3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>temperatura_local</sys_name>
+        <sys_package display_value="Volunteer Connect" source="x_1387853_volunt_0">e58692eb83853210a6adb955eeaad312</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Volunteer Connect">e58692eb83853210a6adb955eeaad312</sys_scope>
+        <sys_update_name>sys_ui_policy_action_ebd484dc83113210a6adb955eeaad3b3</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-14 15:19:22</sys_updated_on>
+        <table>x_1387853_volunt_0_projeto_voluntario</table>
+        <ui_policy display_value="Read Only Fields">ab3440dc83113210a6adb955eeaad361</ui_policy>
+        <value/>
+        <value_action>ignore</value_action>
+        <visible>ignore</visible>
+    </sys_ui_policy_action>
+    <sys_translated_text action="DELETE" query="documentkey=ebd484dc83113210a6adb955eeaad3b3"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Volunteer Connect">e58692eb83853210a6adb955eeaad312</application>
+        <file_path/>
+        <instance_id>b5c4b5ccff896254c80bf8e4fc4fd9b7</instance_id>
+        <instance_name>dev330130</instance_name>
+        <name>sys_ui_policy_action_ebd484dc83113210a6adb955eeaad3b3</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_policy_action"><sys_ui_policy_action action="INSERT_OR_UPDATE"><cleared>false</cleared><disabled>true</disabled><field>temperatura_local</field><field_message/><field_message_type>none</field_message_type><mandatory>ignore</mandatory><sys_class_name>sys_ui_policy_action</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-11-14 15:19:22</sys_created_on><sys_id>ebd484dc83113210a6adb955eeaad3b3</sys_id><sys_mod_count>0</sys_mod_count><sys_name>temperatura_local</sys_name><sys_package display_value="Volunteer Connect" source="x_1387853_volunt_0">e58692eb83853210a6adb955eeaad312</sys_package><sys_policy/><sys_scope display_value="Volunteer Connect">e58692eb83853210a6adb955eeaad312</sys_scope><sys_update_name>sys_ui_policy_action_ebd484dc83113210a6adb955eeaad3b3</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-11-14 15:19:22</sys_updated_on><table>x_1387853_volunt_0_projeto_voluntario</table><ui_policy display_value="Read Only Fields">ab3440dc83113210a6adb955eeaad361</ui_policy><value/><value_action>ignore</value_action><visible>ignore</visible></sys_ui_policy_action><sys_translated_text action="delete_multiple" query="documentkey=ebd484dc83113210a6adb955eeaad3b3"/></record_update>]]></payload>
+        <payload_hash>873736234</payload_hash>
+        <record_name>temperatura_local</record_name>
+        <reverted_from/>
+        <source>e58692eb83853210a6adb955eeaad314</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-14 15:19:22</sys_created_on>
+        <sys_id>e3d4401083513210a6adb955eeaad3d6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19a82f31d4e0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-14 15:19:22</sys_updated_on>
+        <type>UI Policy Action</type>
+        <update_guid>a7d484dcc71132109750c845a1cdebb5</update_guid>
+        <update_guid_history>a7d484dcc71132109750c845a1cdebb5:873736234</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-14 15:19:36</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_policy_action">sys_ui_policy_action</sys_db_object>
+        <sys_id>12e428a3823d49298c5ef0c9ebfa64b1</sys_id>
+        <sys_metadata>ebd484dc83113210a6adb955eeaad3b3</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>temperatura_local</sys_name>
+        <sys_package display_value="Volunteer Connect" source="x_1387853_volunt_0">e58692eb83853210a6adb955eeaad312</sys_package>
+        <sys_parent display_value="Read Only Fields">ab3440dc83113210a6adb955eeaad361</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Volunteer Connect">e58692eb83853210a6adb955eeaad312</sys_scope>
+        <sys_scope_delete display_value="">1a1edccfed964e499388170263d3bcf1</sys_scope_delete>
+        <sys_update_name>sys_ui_policy_action_ebd484dc83113210a6adb955eeaad3b3</sys_update_name>
+        <sys_update_version display_value="sys_ui_policy_action_ebd484dc83113210a6adb955eeaad3b3">e3d4401083513210a6adb955eeaad3d6</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-14 15:19:36</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_module">
+    <sys_app_module action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <application display_value="Volunteer Connect">dc9ed6e783c53210a6adb955eeaad3e3</application>
+        <assessment/>
+        <device_type/>
+        <filter/>
+        <hint>Registro de Voluntários</hint>
+        <homepage/>
+        <image/>
+        <link_type>LIST</link_type>
+        <map_page/>
+        <mobile_title>Registro Voluntário</mobile_title>
+        <mobile_view_name>Mobile</mobile_view_name>
+        <name>x_1387853_volunt_0_registro</name>
+        <order>300</order>
+        <override_menu_roles>false</override_menu_roles>
+        <query/>
+        <report/>
+        <require_confirmation>true</require_confirmation>
+        <roles>x_1387853_volunt_0.admin,x_1387853_volunt_0.manager</roles>
+        <sys_class_name>sys_app_module</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-12 18:39:12</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>352f162b83c53210a6adb955eeaad3d1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Registro Voluntário</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Volunteer Connect" source="x_1387853_volunt_0">e58692eb83853210a6adb955eeaad312</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Volunteer Connect">e58692eb83853210a6adb955eeaad312</sys_scope>
+        <sys_update_name>sys_app_module_352f162b83c53210a6adb955eeaad3d1</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-12 18:39:12</sys_updated_on>
+        <timeline_page/>
+        <title>Registro Voluntário</title>
+        <uncancelable>false</uncancelable>
+        <view_name/>
+        <window_name/>
+    </sys_app_module>
+</record_update>

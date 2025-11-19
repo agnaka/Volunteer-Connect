@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="33495aef83853210a6adb955eeaad3ba" extends="task" label="Registro" max_length="40" name="x_1387853_volunt_0_registro" type="collection">
+        <element label="Projeto" max_length="32" name="projeto" reference="x_1387853_volunt_0_projeto_voluntario" reference_qual="vagas_disponiveis!=0^EQ" reference_qual_condition="vagas_disponiveis!=0^EQ" type="reference"/>
+        <element default="javascript:gs.now()" dynamic_default_value="fb7553e85f220100a9ad2572f2b477b4" label="Data de Inscrição" max_length="40" name="data_de_inscricao" type="glide_date" use_dynamic_default="true"/>
+        <element label="Reproval Reason" max_length="4000" name="reproval_reason" type="string"/>
+        <element label="Breve_motivação" max_length="4000" name="breve_motivacao" type="string"/>
+        <element label="Breve Motivação" max_length="1000" name="breve_motiva_o" type="string"/>
+    </element>
+</database>

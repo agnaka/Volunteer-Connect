@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="breve_motivacao" label="Breve_motivação" language="en" table="x_1387853_volunt_0_registro">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>breve_motivacao</element>
+            <help/>
+            <hint/>
+            <label>Breve_motivação</label>
+            <language>en</language>
+            <name>x_1387853_volunt_0_registro</name>
+            <plural>Breve_motivaçãos</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-11-14 20:02:48</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Breve_motivação</sys_name>
+            <sys_package display_value="Volunteer Connect" source="x_1387853_volunt_0">e58692eb83853210a6adb955eeaad312</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Volunteer Connect">e58692eb83853210a6adb955eeaad312</sys_scope>
+            <sys_update_name>sys_documentation_x_1387853_volunt_0_registro_breve_motivacao_en</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-11-14 20:02:48</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

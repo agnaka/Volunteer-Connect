@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_catalog">
+    <sc_cat_item_catalog action="INSERT_OR_UPDATE">
+        <sc_cat_item display_value="Participação Voluntário">3fa3e2ef83c53210a6adb955eeaad341</sc_cat_item>
+        <sc_catalog display_value="Service Catalog">e0d08b13c3330100c8b837659bba8fb4</sc_catalog>
+        <sys_class_name>sc_cat_item_catalog</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-12 19:08:31</sys_created_on>
+        <sys_id>f02662e383093210a6adb955eeaad3a1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Service Catalog.Participação Voluntário</sys_name>
+        <sys_package display_value="Volunteer Connect" source="x_1387853_volunt_0">e58692eb83853210a6adb955eeaad312</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Volunteer Connect">e58692eb83853210a6adb955eeaad312</sys_scope>
+        <sys_update_name>sc_cat_item_catalog_f02662e383093210a6adb955eeaad3a1</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-12 19:08:31</sys_updated_on>
+    </sc_cat_item_catalog>
+</record_update>

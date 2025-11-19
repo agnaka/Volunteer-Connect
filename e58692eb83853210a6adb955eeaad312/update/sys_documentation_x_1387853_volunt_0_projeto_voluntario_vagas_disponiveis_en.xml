@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="vagas_disponiveis" label="Vagas Disponíveis" language="en" table="x_1387853_volunt_0_projeto_voluntario">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>vagas_disponiveis</element>
+            <help/>
+            <hint/>
+            <label>Vagas Disponíveis</label>
+            <language>en</language>
+            <name>x_1387853_volunt_0_projeto_voluntario</name>
+            <plural/>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-11-12 18:06:00</sys_created_on>
+            <sys_mod_count>3</sys_mod_count>
+            <sys_name>Vagas Disponíveis</sys_name>
+            <sys_package display_value="Volunteer Connect" source="x_1387853_volunt_0">e58692eb83853210a6adb955eeaad312</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Volunteer Connect">e58692eb83853210a6adb955eeaad312</sys_scope>
+            <sys_update_name>sys_documentation_x_1387853_volunt_0_projeto_voluntario_vagas_disponiveis_en</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-11-12 18:06:03</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

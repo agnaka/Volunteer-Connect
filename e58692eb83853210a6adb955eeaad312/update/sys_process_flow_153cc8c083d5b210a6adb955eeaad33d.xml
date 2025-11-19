@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_process_flow">
+    <sys_process_flow action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <condition table="x_1387853_volunt_0_registro">state=4^EQ<item display_value="Reprovado" endquery="false" field="state" goto="false" newquery="false" operator="=" or="false" value="4"/>
+            <item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/>
+        </condition>
+        <description/>
+        <label>Reprovado</label>
+        <name>Reprovado</name>
+        <order>400</order>
+        <sys_class_name>sys_process_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-13 21:12:58</sys_created_on>
+        <sys_id>153cc8c083d5b210a6adb955eeaad33d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Reprovado</sys_name>
+        <sys_package display_value="Volunteer Connect" source="x_1387853_volunt_0">e58692eb83853210a6adb955eeaad312</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Volunteer Connect">e58692eb83853210a6adb955eeaad312</sys_scope>
+        <sys_update_name>sys_process_flow_153cc8c083d5b210a6adb955eeaad33d</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-13 21:12:58</sys_updated_on>
+        <table>x_1387853_volunt_0_registro</table>
+    </sys_process_flow>
+</record_update>

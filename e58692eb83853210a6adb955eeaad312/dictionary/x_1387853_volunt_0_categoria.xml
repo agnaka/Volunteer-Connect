@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="ab7816af83853210a6adb955eeaad3fa" label="Categoria" max_length="40" name="x_1387853_volunt_0_categoria" type="collection">
+        <element display="true" label="Categoria" max_length="250" name="categoria" type="string"/>
+    </element>
+</database>

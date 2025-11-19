@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="bf07922f83853210a6adb955eeaad322" label="Projeto Voluntario" max_length="40" name="x_1387853_volunt_0_projeto_voluntario" type="collection">
+        <element label="Descrição" max_length="4000" name="descricao" type="string"/>
+        <element default="0" label="Vagas Disponíveis" max_length="40" name="vagas_disponiveis" type="integer"/>
+        <element label="Integration Error Message" max_length="250" name="integration_error_message" type="string"/>
+        <element display="true" label="Nome" max_length="250" name="nome" type="string"/>
+        <element label="Temperatura Local" max_length="250" name="temperatura_local" type="string"/>
+        <element label="Categoria" max_length="250" name="categoria" reference="x_1387853_volunt_0_categoria" type="reference"/>
+        <element label="Hora Local" max_length="250" name="hora_local" type="string"/>
+        <element label="Condição Atual" max_length="2050" name="condicao_atual" type="string"/>
+        <element default="0" label="Vagas Ocupadas" max_length="250" name="vagas_ocupadas" type="integer"/>
+        <element label="Pais" max_length="250" name="pais" type="string"/>
+        <element label="Coordenador" max_length="32" name="coordenador" reference="sys_user" reference_qual="roles=x_1387853_volunt_0.manager^EQ" reference_qual_condition="roles=x_1387853_volunt_0.manager^EQ" type="reference"/>
+        <element default="0" label="Total vagas" max_length="40" name="total_vagas" type="integer"/>
+        <element label="Latitude" max_length="100" name="latitude" type="string"/>
+        <element choice="1" label="Integration State" max_length="40" name="integration_state" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Integration Success" value="3"/>
+                <element inactive_on_update="false" label="Integration Failure" value="4"/>
+                <element inactive_on_update="false" label="Integrating" value="2"/>
+                <element inactive_on_update="false" label="Starting" value="1"/>
+            </choice>
+        </element>
+        <element label="Longitude" max_length="100" name="longitude" type="string"/>
+        <element label="Data de Início" max_length="40" name="data_de_inicio" type="glide_date"/>
+        <element label="Data de Término" max_length="40" name="data_de_termino" type="glide_date"/>
+        <element label="Cidade" max_length="250" name="cidade" type="string"/>
+        <index name="index">
+            <element name="coordenador"/>
+        </index>
+    </element>
+</database>
